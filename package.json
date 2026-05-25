@@ -1,0 +1,12 @@
+{
+  "name": "simon",
+  "version": "1.0.0",
+  "description": "Simon game with Express leaderboard API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
